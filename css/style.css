@@ -35,13 +35,13 @@ body{ min-height: 100vh; font-family: 'Franklin Gothic Medium', 'Arial Narrow', 
 .main-w{   width: 55%; text-align: center;margin: 100px auto 50px;}
 .w-title{font-size: 50px; color: #333; text-transform: capitalize; font-family:'Poppins', sans-serif;}
 .w-line{  width: 100px;height: 4px;background-color: #b57686;margin: 20px auto 50px;}
-.w-container{   width: 90%; height: 350px; margin: 100px auto; align-items: center;}
+.w-container{   width: 90%;height: auto; overflow: auto; margin: 100px auto; align-items: center;}
 .ww::after { content: ""; position: absolute; width: 0; height:0; background-color:#b57686; left: 0; top: 0;z-index: 0; opacity: 0.3;}
 .ww i,.ww h3,.ww p,.ww a { position: relative; z-index: 1;}
 .ww:hover::after {  width: 100%; transition: 0.5s; height: 100%;}
-.ww{   width: 26%;height: 285px;border: 1px solid #b48a98;border-radius: 12px; text-align: center; background-color: #fff; float: left;  margin: 0 3.5%; position: relative;}
+.ww{   width: 26%;height: 300px;border: 1px solid #b48a98;border-radius: 12px; text-align: center; background-color: #fff; float: left;  margin: 0 3.5%; position: relative;}
 .ww i {font-size: 35px; color: #b57686; margin-top: 30px;}
-.ww h3 {margin: 20px; font-size: 30px;}
+.ww h3 { font-size: 26px; margin: 20px 10px;}
 .ww p{margin: 20px; font-size: large; color:#555555;}
 .ww a{display: block;color: #B76E79; text-decoration: none; font-size: 20px;padding: 25px 15px; font-size: 25px;}
 .ww:hover h3{ color: #ffffff;}
@@ -110,7 +110,7 @@ body{ min-height: 100vh; font-family: 'Franklin Gothic Medium', 'Arial Narrow', 
 .p-container{   width: 90%; height: 350px; margin: 70px  210px; align-items: center;}
 .pp{  width: 24%;height: 480px;border: 1px solid #b48a98;border-radius: 12px; text-align: center; background-color: #fff; float: left;  margin: 0 2.2%;position: relative; }
 .pp h3 {margin: 20px; font-size: 20px; padding-top: 20px;}
-.pp p{margin: 20px; font-size: 25px; color:#555555;}
+.pp p{margin: 20px; font-size: 20px; color:#555555;}
 .price-circle { width: 130px; height: 130px; border: 2px solid #b57686; border-radius: 50%;  text-align: center;  margin: 0 auto 35px; position: relative;}
 .price {font-size: 34px;font-weight: 700; color: #111; position: absolute; top: 25px; left: 0; width: 100%}
 .price-unit {font-size: 17px; font-weight: 600;color: #111; top: 65px; left: 0; width: 100%;position: absolute;}
@@ -127,7 +127,7 @@ body{ min-height: 100vh; font-family: 'Franklin Gothic Medium', 'Arial Narrow', 
 .customer-r {    width: 39%; background-color: #ffffff00;  margin: 55px 40px; border-radius: 12px; flex: 1;  float: left; z-index:2; position: relative; top: 110px; left: 140px;}
 .r-container img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover;  float: left;   margin-right: 20px;}
 .customer-r h2 { font-size: 30px;color: #fff; margin: 10px  8px;  margin-left: 15px;}
-.customer-r span { font-size: 20px;  color: #ffc4d2; margin: 10px;}
+.customer-r span { font-size: 15px;  color: #ffc4d2; margin: 10px;}
 .stars { color: #D6A64F;font-size: 20px; letter-spacing: 2px; margin-top: 5px; margin-right: 26px; }
 .customer-r p {font-size: 22px; color:#fff; line-height: 1.8; margin-bottom: 0;}
 
@@ -156,7 +156,7 @@ body{ min-height: 100vh; font-family: 'Franklin Gothic Medium', 'Arial Narrow', 
 .news-line { width: 120px;  height: 4px; background-color: #B76E79; margin: auto;}
 .news-container { width: 90%;  margin: auto;}
 .news-parent { overflow: hidden; margin-top: 50px;}
-.news-item { float: left; width: 26%; background-color: #FFFFFF;border-radius: 12px; border:1.5px solid #b48a98;height: 580px;position: relative; }
+.news-item { float: left; width: 26%; background-color: #FFFFFF;border-radius: 12px; border:1.5px solid #b48a98;height: 590px;position: relative; }
 .team-n{margin:0px 5%;}
 .news-item:first-child { margin-left: 7.5%;}
 .news-img { width: 90%; height: 340px; position: relative;margin: auto; padding: 20px 0px;  z-index: 2; position: relative;}
@@ -165,7 +165,7 @@ body{ min-height: 100vh; font-family: 'Franklin Gothic Medium', 'Arial Narrow', 
 .news-icons i { color: #a87986; margin-right: 5px;}
 .news-info { padding: 15px 20px; height: 220px; text-align: center;}
 .news-info h2 {   font-size: 23px;   color: #333333;   margin-top: 5px;  margin-bottom: 15px; z-index: 1;position: relative;}
-.news-info p { font-size: 18px; color: #555555;line-height: 1.6;}
+.news-info p { font-size: 16px; color: #555555;line-height: 1.6;}
 .news-info a { display: inline-block;font-size: 20px;color: #B76E79;text-decoration: none; margin-top: 15px;}
 .news-item::after{ content: ""; position: absolute; width: 100%; height:0; background-color:#b57686;  top: 0;z-index: 0; opacity: 0.3;left: 0; transition: 0.5s;}
 .news-item:hover::after {  width: 100%; height: 100%; border-radius:12px ;}
