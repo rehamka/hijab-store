@@ -108,7 +108,7 @@ body{ min-height: 100vh; font-family: 'Franklin Gothic Medium', 'Arial Narrow', 
 .p-title{font-size: 32px; color: #333; text-transform: capitalize; font-family:'Poppins', sans-serif;}
 .p-line{  width: 100px;height: 4px;background-color: #b57686;margin: 15px auto 38px;}
 .p-container{   width: 90%;  display: flex; justify-content: center; height: auto; margin: 50px auto; }
-.pp{  width: 24%;height: auto;border: 1px solid #b48a98;border-radius: 12px; text-align: center; background-color: #fff; float: left;  margin: 0 2.2%;position: relative;padding-bottom: 25px; }
+.pp{  width: 24%;height: auto;border: 1px solid #b48a98;border-radius: 12px; text-align: center; background-color: #fff; float: left;  margin: 0 2%;position: relative;padding-bottom: 25px; }
 .pp h3 {margin: 15px; font-size: 16px; padding-top: 12px;}
 .pp p{margin: 15px; font-size: 15px; color:#555555;}
 .price-circle { width: 98px; height: 98px; border: 2px solid #b57686; border-radius: 50%;  text-align: center; margin-bottom: 26px; position: relative;}
